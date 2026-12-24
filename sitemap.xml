@@ -2,9 +2,57 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://luckybaetzby.github.io/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://luckybaetzby.github.io/posts/jobs/2026-12-25-year-end-public-jobs.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://luckybaetzby.github.io/posts/parenting/2026-12-25-winter-break-free-programs.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://luckybaetzby.github.io/posts/outing/2026-12-25-seoul-new-year-sunrise-15.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://luckybaetzby.github.io/posts/life/2026-12-25-pension-irp-tax-credit-deadline.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://luckybaetzby.github.io/posts/realestate/2026-12-25-jeonbuk-youth-maeip-housing.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://luckybaetzby.github.io/posts/benefits/2026-12-25-forest-welfare-voucher-new-start-fund.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://luckybaetzby.github.io/posts/auto/2026-12-25-ev-subsidy-2027-overhaul.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://luckybaetzby.github.io/posts/food/2026-12-25-convenience-cafe-year-end-deals.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://luckybaetzby.github.io/posts/food/2026-12-24-year-end-food-deals.html</loc>
