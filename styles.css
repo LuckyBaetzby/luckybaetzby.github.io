@@ -245,6 +245,81 @@ img { max-width: 100%; height: auto; display: block; }
   color: var(--accent);
 }
 
+/* ---------- 카테고리 카드 · 필터 탭 ---------- */
+.category-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 12px;
+}
+.category-card {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 14px 16px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  color: var(--ink);
+  transition: border-color .15s ease, transform .15s ease;
+}
+.category-card:hover {
+  text-decoration: none;
+  border-color: color-mix(in srgb, var(--accent) 40%, var(--line));
+  transform: translateY(-1px);
+}
+.category-card strong { font-size: 15.5px; font-weight: 800; letter-spacing: -.01em; }
+.category-card span { font-size: 13px; color: var(--muted); line-height: 1.5; }
+
+.category-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 20px;
+}
+.cat-tab {
+  appearance: none;
+  -webkit-appearance: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 13px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--ink-2);
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.2;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background .15s ease, color .15s ease, border-color .15s ease;
+}
+.cat-tab:hover { border-color: color-mix(in srgb, var(--accent) 40%, var(--line)); }
+.cat-tab.is-active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-ink);
+}
+.cat-tab .cat-count {
+  font-size: 12px;
+  font-weight: 700;
+  opacity: .7;
+  font-variant-numeric: tabular-nums;
+}
+.cat-tab.is-active .cat-count { opacity: .9; }
+.post-card[hidden] { display: none; }
+.empty-state {
+  margin: 18px 0 0;
+  padding: 28px 20px;
+  text-align: center;
+  color: var(--muted);
+  background: var(--surface);
+  border: 1px dashed var(--line);
+  border-radius: var(--radius);
+  font-size: 15px;
+}
+
 /* ---------- 소개 ---------- */
 .about-grid {
   display: grid;
@@ -489,6 +564,20 @@ img { max-width: 100%; height: auto; display: block; }
   body { font-size: 16.5px; }
   .hero { padding: 38px 0 22px; }
   .site-nav a { padding: 8px 8px; font-size: 14px; }
+  .category-tabs {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    margin-left: -20px;
+    margin-right: -20px;
+    padding: 2px 20px 8px;
+  }
+  .category-tabs::-webkit-scrollbar { display: none; }
+  .cat-tab { flex: 0 0 auto; font-size: 13.5px; padding: 8px 12px; }
+  .category-cards { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
+  .category-card { padding: 12px 13px; }
+  .category-card span { display: none; }
   .about-grid { grid-template-columns: 1fr; }
   .article-wrap { padding-top: 30px; }
   .article-body { font-size: 16.5px; }
