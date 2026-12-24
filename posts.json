@@ -1,0 +1,28 @@
+{
+  "site": {
+    "name": "배정우의 EV·수입차 노트",
+    "tagline": "매일 아침 정리하는 국내외 전기차·수입차 신차·보조금·시장 리포트",
+    "url": "https://luckybaetzby.github.io/",
+    "author": "배정우",
+    "locale": "ko_KR",
+    "description": "매일 아침 정리하는 국내외 전기차·수입차 신차·보조금·시장 리포트. BYD·볼보·테슬라 등 수입차 시장의 숫자와 흐름을 현장의 시선으로 읽습니다."
+  },
+  "posts": [
+    {
+      "slug": "2026-12-24-byd-dolphin-10k",
+      "title": "2,450만 원 전기차가 일을 냈다…BYD 돌핀, 출시 첫해 1만 대 눈앞",
+      "description": "BYD 돌핀이 11월까지 누적 9,729대를 등록하며 출시 첫해 1만 대 돌파를 눈앞에 뒀다. 2,450만 원이라는 가격이 만든 결과와 BYD·DT네트웍스의 2026년 성적을 숫자로 정리했다.",
+      "date": "2026-12-24",
+      "dateModified": "2026-12-24",
+      "category": "시장 리포트",
+      "readingTime": "5분",
+      "tags": ["BYD", "BYD 돌핀", "DT네트웍스", "수입전기차", "전기차 시장"],
+      "url": "posts/2026-12-24-byd-dolphin-10k.html",
+      "excerpt": "출시 첫해 1만 대 눈앞. 테슬라 모델Y도 첫해엔 8,891대에 그쳤다. 2,450만 원부터 시작하는 소형 전기 해치백 돌핀이 수입차 순위표를 바꾼 배경을 숫자로 읽어 본다.",
+      "sources": [
+        "https://www.edaily.co.kr/News/Read?newsId=04106566645681472",
+        "https://news.nate.com/view/20261224n02701"
+      ]
+    }
+  ]
+}
