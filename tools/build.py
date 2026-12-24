@@ -25,8 +25,10 @@ POSTS_JSON = ROOT / "posts.json"
 
 # 추후 상담 문의 링크(카카오톡 오픈채팅·네이버 폼·전화번호 등)가 정해지면
 # 아래 CONTACT_URL 과 CONTACT_LABEL 만 바꾸면 홈/글 페이지 CTA에 반영된다.
-CONTACT_URL = "#contact"
-CONTACT_LABEL = "상담 문의"
+CONTACT_URL = "tel:010-9156-0095"
+CONTACT_LABEL = "전화 010-9156-0095"
+SMS_URL = "sms:010-9156-0095"
+SMS_LABEL = "문자 문의"
 
 
 def esc(s: str) -> str:
@@ -60,7 +62,7 @@ def render_card(post: dict, featured: bool = False) -> str:
     title_tag = "h2" if featured else "h3"
     cls = "post-card featured" if featured else "post-card"
     return f"""
-      <a class="{cls}" href="{esc(post['url'])}">
+      <a class="{cls}" href="/{esc(post['url'])}">
         <div class="meta"><span class="date"><time datetime="{esc(iso_date(post['date']))}">{esc(fmt_date(post['date']))}</time></span><span>·</span><span>{esc(post.get('category', '칼럼'))}</span><span>·</span><span>{esc(post.get('readingTime', '5분'))}</span></div>
         <{title_tag}>{esc(post['title'])}</{title_tag}>
         <p class="excerpt">{esc(post.get('excerpt') or post.get('description', ''))}</p>
@@ -203,9 +205,12 @@ def build_index(data: dict) -> str:
         <div class="cta-box">
           <div>
             <h2>차량 상담 · 제휴 문의</h2>
-            <p>전기차 보조금, 신차 출고 견적, 시승 관련 문의를 받습니다. 상담 창구는 곧 열릴 예정입니다.</p>
+            <p>전기차 보조금, 신차 출고 견적, 시승 관련 문의는 편하게 전화나 문자로 연락 주세요.</p>
           </div>
-          <a class="btn btn-primary" href="{esc(CONTACT_URL)}">{esc(CONTACT_LABEL)}</a>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;">
+            <a class="btn btn-primary" href="{esc(CONTACT_URL)}">{esc(CONTACT_LABEL)}</a>
+            <a class="btn" style="border:1px solid var(--border);background:var(--surface);color:var(--text);" href="{esc(SMS_URL)}">{esc(SMS_LABEL)}</a>
+          </div>
         </div>
       </div>
     </section>
