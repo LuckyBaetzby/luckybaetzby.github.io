@@ -51,6 +51,213 @@
   ],
   "posts": [
     {
+      "slug": "kia-january-2027-offers",
+      "title": "[400만원·1월 31일] 기아 1월 구매혜택…카니발 400만·쏘렌토 300만",
+      "description": "기아가 2027년 1월 '이 달의 구매 혜택'을 열었다. 카니발 가솔린은 2026년 10월 생산분 400만원, 쏘렌토는 200만원에 하이브리드 개별소비세 지원 100만원이 붙는다. EV3~EV9는 2026년 9월 생산분 100만원이다.",
+      "date": "2027-01-02",
+      "dateModified": "2027-01-02",
+      "category": "자동차·전기차·보조금",
+      "categorySlug": "auto",
+      "readingTime": "5분",
+      "tags": [
+        "기아 1월 구매혜택",
+        "카니발 400만원",
+        "쏘렌토 하이브리드 개소세",
+        "EV3 100만원",
+        "기아 트레이드인"
+      ],
+      "url": "posts/auto/2027-01-02-kia-january-2027-offers.html",
+      "sources": [
+        "https://www.kia.com/kr/buy/special-offers",
+        "https://www.sorrento0607.com/2027/01/2027-january-kia-discount-promotion-carnival-sorento-ev3-guide.html",
+        "https://common-engineer-ji.com/619"
+      ],
+      "excerpt": "기아 1월 구매혜택은 2026년 9~10월 생산분 재고가 열쇠예요. 카니발 가솔린 400만원, 쏘렌토 200만원+하이브리드 100만원, EV는 100만원이 붙어요."
+    },
+    {
+      "slug": "yongin-library-jobs-15",
+      "title": "[15명·1월 8일] 용인 도서관 사서도우미…시급 1만 2,380원",
+      "description": "용인시 도서관사업소가 동부·중부도서관 사서도우미 10명과 신중년경력형 상호대차 지원 5명을 모집한다. 접수는 2027년 1월 4일부터 8일 오후 6시까지, 근무는 2월 1일 시작이다.",
+      "date": "2027-01-02",
+      "dateModified": "2027-01-02",
+      "category": "일자리·채용",
+      "categorySlug": "jobs",
+      "readingTime": "5분",
+      "tags": [
+        "용인 도서관 채용",
+        "사서도우미 10명",
+        "용인 기간제근로자",
+        "시급 12,380원",
+        "신중년 상호대차"
+      ],
+      "url": "posts/jobs/2027-01-02-yongin-library-jobs-15.html",
+      "sources": [
+        "http://www.yongin.go.kr/job/empmntestinfo/BD_selectEmpmnTestInfo.do?empmnSn=3846&q_menu=3",
+        "http://www.yongin.go.kr/job/empmntestinfo/BD_selectEmpmnTestInfo.do?empmnSn=3848&q_menu=3",
+        "http://www.yongin.go.kr/job/empmntestinfo/BD_selectEmpmnTestInfo.do?empmnSn=3847&q_menu=3",
+        "http://yongin.go.kr/job/empmntestinfo/BD_selectEmpmnTestInfo.do?empmnSn=3849&q_menu=3",
+        "https://www.gonggongjob.kr/jobs/board-18ggl-zxco00",
+        "https://jinhakm.tistory.com/183"
+      ],
+      "excerpt": "용인 동부·중부도서관이 사서도우미 10명과 신중년 상호대차 5명을 뽑아요. 접수는 1월 4일~8일 오후 6시, 보수는 시급 1만 2,380원이에요."
+    },
+    {
+      "slug": "college-loan-2027-first-semester",
+      "title": "[1.7%·1월 5일] 2027학년도 1학기 학자금대출…생활비 400만원",
+      "description": "한국장학재단이 2027학년도 1학기 학자금대출 신청을 1월 5일 오전 9시부터 5월 19일 오후 6시까지 받는다. 금리는 연 1.7%로 동결되고 생활비 대출은 연 400만원까지다.",
+      "date": "2027-01-02",
+      "dateModified": "2027-01-02",
+      "category": "지원금·복지",
+      "categorySlug": "benefits",
+      "readingTime": "5분",
+      "tags": [
+        "2027 학자금대출",
+        "학자금대출 1.7%",
+        "생활비 대출 400만원",
+        "ICL 긴급생계곤란",
+        "한국장학재단"
+      ],
+      "url": "posts/benefits/2027-01-02-college-loan-2027-first-semester.html",
+      "sources": [
+        "https://www.kosaf.go.kr",
+        "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323915&menuNo=200318",
+        "https://jj.ac.kr/jj/community/notice03.do?articleNo=538945&mode=view",
+        "https://www.cku.ac.kr/bbs/cku_kr/1202/370013/artclView.do",
+        "https://www.kw.ac.kr/ko/life/notice.jsp?BoardMode=view&DUID=53936"
+      ],
+      "excerpt": "2027학년도 1학기 학자금대출이 1월 5일 오전 9시에 열려요. 금리는 연 1.7% 동결, 생활비는 연 400만원(학기당 200만원)까지 받을 수 있어요."
+    },
+    {
+      "slug": "ansan-singil2-a1-newlywed-town",
+      "title": "[357세대·1월 18일] 안산신길2 A-1 신혼희망타운…4억 5,914만원부터",
+      "description": "LH가 경기 안산시 단원구 안산신길2 A-1블록 신혼희망타운 공공분양 357세대를 모집한다. 신혼부부·예비신혼부부·한부모가족 접수는 1월 18~19일, 분양가는 최고 4억 5,914만원부터다.",
+      "date": "2027-01-02",
+      "dateModified": "2027-01-02",
+      "category": "부동산·청약",
+      "categorySlug": "realestate",
+      "readingTime": "5분",
+      "tags": [
+        "안산신길2 A-1",
+        "신혼희망타운 357세대",
+        "LH 공공분양",
+        "1월 18일 청약",
+        "4억 5,914만원"
+      ],
+      "url": "posts/realestate/2027-01-02-ansan-singil2-a1-newlywed-town.html",
+      "sources": [
+        "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=39&ccrCnntSysDsCd=02&mi=1027&panId=0000061243&uppAisTpCd=39",
+        "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026820016&pblancNo=2026820016",
+        "https://www.myland.kr/subscription/2026820016",
+        "https://www.apachart.com/subscription/2026820016",
+        "https://aptalert.co.kr/presales/%EC%95%88%EC%82%B0%EC%8B%A0%EA%B8%B82-a-1%EB%B8%94%EB%A1%9D-%EC%8B%A0%ED%98%BC%ED%9D%AC%EB%A7%9D%ED%83%80%EC%9A%B4"
+      ],
+      "excerpt": "안산신길2 A-1 신혼희망타운 357세대가 1월 18~19일 접수해요. 55㎡ 분양가는 4억 5,906만~4억 5,914만원, 입주는 2030년 4월이에요."
+    },
+    {
+      "slug": "new-year-cafe-pizza-deals",
+      "title": "[30%·1월 17일] 공차 신한카드 30%…도미노 포장 40% 새해 할인",
+      "description": "2027년 새해 외식업계가 카드 제휴와 신년 이벤트 할인을 쏟아냈다. 공차는 신한카드 16종 30%, 파스쿠찌는 해피오더 20%, 도미노피자는 신년 운세 확인 시 포장 40% 쿠폰을 준다.",
+      "date": "2027-01-02",
+      "dateModified": "2027-01-02",
+      "category": "맛집·할인",
+      "categorySlug": "food",
+      "readingTime": "5분",
+      "tags": [
+        "공차 신한카드 30%",
+        "도미노 스트리트 포장 40%",
+        "파스쿠찌 딸기 20%",
+        "파파존스 필리치즈",
+        "KFC 폼폼푸린"
+      ],
+      "url": "posts/food/2027-01-02-new-year-cafe-pizza-deals.html",
+      "sources": [
+        "https://www.mk.co.kr/news/business/12247623",
+        "https://etoland.co.kr/b/hotdeal/view/1%EC%9B%94-1%EC%9D%BC%EA%B8%88-%EC%83%88%ED%95%B4-%EC%97%B0%ED%9C%B4-%EC%B9%98%ED%82%A8-1431-%ED%94%BC%EC%9E%90-%ED%8F%AC%EC%9E%A5-40-%EB%93%B1-%EC%B9%98%ED%82%A8-%ED%94%BC%EC%9E%90-%EB%B2%84%EA%B1%B0-%ED%95%A0%EC%9D%B8-%EB%AA%A8%EC%9D%8C-9705242",
+        "https://ppakkomi.com/franchise-deals",
+        "https://deal.modunow.com/c/food/"
+      ],
+      "excerpt": "새해 첫 달 카페·피자 할인이 몰렸어요. 공차 신한카드 30%, 파스쿠찌 20%, 도미노 포장 40% 쿠폰, 파파존스 신메뉴 7,000~1만원 할인까지예요."
+    },
+    {
+      "slug": "cheorwon-hantangang-ice-trekking",
+      "title": "[1만원·1월 16일] 철원 한탄강 얼음트레킹…30일간 8.5km",
+      "description": "제15회 철원 한탄강 얼음트레킹 축제가 2027년 1월 16일부터 2월 14일까지 30일간 열린다. 성인 입장료 1만원 중 5,000원을 철원사랑상품권으로 돌려준다.",
+      "date": "2027-01-02",
+      "dateModified": "2027-01-02",
+      "category": "나들이·행사",
+      "categorySlug": "outing",
+      "readingTime": "5분",
+      "tags": [
+        "철원 한탄강 얼음트레킹",
+        "2027 겨울축제",
+        "칠갑산 얼음분수축제",
+        "대관령눈꽃축제",
+        "8.5km 물윗길"
+      ],
+      "url": "posts/outing/2027-01-02-cheorwon-hantangang-ice-trekking.html",
+      "sources": [
+        "https://travelweek.visitkorea.or.kr/kfes/detail/fstvlDetail.do?cntntsNm=%EC%B2%A0%EC%9B%90%ED%95%9C%ED%83%84%EA%B0%95%EC%96%BC%EC%9D%8C%ED%8A%B8%EB%A0%88%ED%82%B9%EC%B6%95%EC%A0%9C&fstvlCntntsId=e545101d-5bed-4a95-85c2-9ad0b15a84a6",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01857268&bidPbancOrd=000&fileSeq=3&fileType=&prcmBsneSeCd=03",
+        "https://infobox-1010.tistory.com/entry/2027-%EC%B2%A0%EC%9B%90-%ED%95%9C%ED%83%84%EA%B0%95-%EC%96%BC%EC%9D%8C%ED%8A%B8%EB%A0%88%ED%82%B9-%EC%B6%95%EC%A0%9C-%EC%B4%9D%EC%A0%95%EB%A6%AC-1%EC%9B%94-16%EC%9D%BC-2%EC%9B%94-14%EC%9D%BC",
+        "https://modufest.com/festivals/f1104/notice",
+        "https://yehavha.com/news/articles/2027-01-01-t-100632",
+        "https://www.snowfestival.net/",
+        "https://salimcheck.tistory.com/158"
+      ],
+      "excerpt": "철원 한탄강 얼음트레킹이 1월 16일부터 2월 14일까지 30일간 열려요. 성인 1만원 중 5,000원은 상품권으로 돌려받고, 칠갑산·대관령 축제도 이어져요."
+    },
+    {
+      "slug": "suwon-media-center-winter-class",
+      "title": "[6,000원·1월 5일] 수원시미디어센터 겨울방학…스피치·로블록스",
+      "description": "수원문화재단 수원시미디어센터가 2027년 겨울방학 특별 미디어교육을 연다. 스피치(초1~4) 6,000원, 로블록스 맵 제작소(초4~6) 8,000원으로, 1차 접수는 1월 5일 오전 11시에 시작한다.",
+      "date": "2027-01-02",
+      "dateModified": "2027-01-02",
+      "category": "육아·교육",
+      "categorySlug": "parenting",
+      "readingTime": "5분",
+      "tags": [
+        "수원시미디어센터",
+        "겨울방학 미디어교육",
+        "어린이 스피치",
+        "로블록스 맵 제작소",
+        "숏폼 영화 제작단"
+      ],
+      "url": "posts/parenting/2027-01-02-suwon-media-center-winter-class.html",
+      "sources": [
+        "https://www.swmedia.or.kr/BBS001/1/view.do?articleSeq=2723&rn=1",
+        "https://www.swmedia.or.kr/edu/view.do?bdRoom=1&bdSeqn=20261224094028",
+        "https://swmedia.or.kr/edu/view.do?bdRoom=1&bdSeqn=20261224103421",
+        "https://swmedia.or.kr/edu/list.do?bdRoom=1"
+      ],
+      "excerpt": "수원시미디어센터가 겨울방학 특강을 열어요. 스피치 6,000원, 로블록스 8,000원, 2월 숏폼 영화 8,000원이고 1차 접수는 1월 5일 오전 11시예요."
+    },
+    {
+      "slug": "year-end-tax-simplified-service",
+      "title": "[46종·1월 15일] 연말정산 간소화 개통…일괄제공 동의 1월 19일",
+      "description": "국세청이 2026년 귀속 연말정산 간소화 서비스를 2027년 1월 15일 개통한다. 국민성장펀드 납입액이 더해져 총 46종 공제자료가 열리고, 일괄제공 동의는 1월 19일까지다.",
+      "date": "2027-01-02",
+      "dateModified": "2027-01-02",
+      "category": "생활정보",
+      "categorySlug": "life",
+      "readingTime": "5분",
+      "tags": [
+        "연말정산 간소화 1월 15일",
+        "일괄제공 동의 1월 19일",
+        "46종 공제자료",
+        "국민성장펀드 소득공제",
+        "2026년 귀속 연말정산"
+      ],
+      "url": "posts/life/2027-01-02-year-end-tax-simplified-service.html",
+      "sources": [
+        "https://d.nts.go.kr/comm/nttFileDownload.do?fileKey=ce0344d3cb634f0eddb7a05cff652894",
+        "https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?bbsId=1028&mi=2201&nttSn=1356941",
+        "https://jjung3.tistory.com/81",
+        "https://moneytong.com/blog/2027-january-changes",
+        "https://www.stoen13.com/2026/12/year-end-tax-simplified-service-2027.html"
+      ],
+      "excerpt": "연말정산 간소화 서비스가 1월 15일 열려요. 국민성장펀드 납입액이 더해져 46종이고, 일괄제공 동의는 1월 19일까지예요."
+    },
+    {
       "slug": "2027-01-01-hyundai-january-2027-promotion",
       "title": "[500만원·1월 31일] 현대 신년맞이 기획전…팰리세이드 500만원 할인",
       "description": "현대자동차가 2027년 1월 신년맞이 특별기획전을 연다. 디 올 뉴 팰리세이드(2026년 11월 이전 생산) 500만원, 더 뉴 그랜저(12월 이전) 300만원, 디 올 뉴 아반떼(11월 이전) 200만원 할인에 전기차 EV 얼리버드 100만원까지 붙는다.",
